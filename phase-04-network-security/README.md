@@ -74,7 +74,7 @@ interface range fa0/1 - 5
 - `mac-address sticky` — Automatically learns the connected device's MAC address and adds it to the secure MAC address table.
 - `violation restrict` — Drops traffic from unauthorised MAC addresses while keeping the port active and recording security violations.
 
-*Note: We excluded the trunk port (Gig0/1) because it needs to carry traffic from multiple devices across different VLANs.*
+*Note: I excluded the trunk port (Gig0/1) because it needs to carry traffic from multiple devices across different VLANs.*
 
 ### 8   . Basic Device Hardening
 
